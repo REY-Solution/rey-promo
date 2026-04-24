@@ -12,11 +12,11 @@ const navItems = [
 
 export default function TopNavigation() {
   return (
-    <nav className="bg-white border-b border-border-primary sticky top-0 z-50">
-      <div className="flex items-center gap-4 px-12 py-3 max-w-[1440px] mx-auto">
+    <nav className="bg-white border-b border-border-primary sticky top-0 z-50 w-full">
+      <div className="flex items-center gap-4 px-6 sm:px-8 lg:px-12 py-3 max-w-[1440px] mx-auto">
         {/* Logo */}
-        <div className="shrink-0 w-12 h-10 flex items-center justify-center">
-          <img src={imgReyLogo} alt="Rey" className="h-full w-auto object-contain" />
+        <div className="shrink-0 w-[56px] h-10 flex items-center">
+          <img src={imgReyLogo} alt="Rey" className="h-full w-full object-contain object-left" />
         </div>
 
         {/* Nav links */}

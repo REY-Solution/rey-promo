@@ -43,7 +43,7 @@ const tabs = ['Label', 'Label', 'Label', 'Label'];
 
 function PartnershipCard({ title, img, titleItalic }: { title: string; img: string | null; titleItalic?: string }) {
   return (
-    <div className="bg-white border border-border-tertiary rounded-3xl shadow-[0_0_8px_0_rgba(59,65,69,0.1),0_8px_8px_0_rgba(59,65,69,0.05)] overflow-hidden w-[384px] flex flex-col">
+    <div className="bg-white border border-border-tertiary rounded-3xl shadow-[0_0_8px_0_rgba(59,65,69,0.1),0_8px_8px_0_rgba(59,65,69,0.05)] overflow-hidden w-full flex flex-col">
       {/* Image area */}
       <div className="h-[200px] p-4 flex items-stretch">
         {img ? (
@@ -98,7 +98,8 @@ function Pagination() {
 
 export default function PartnershipList() {
   return (
-    <section className="flex flex-col items-center gap-8 px-[120px] py-[80px]">
+    <section className="w-full">
+      <div className="max-w-[1440px] mx-auto flex flex-col items-center gap-8 px-6 sm:px-10 lg:px-[120px] py-12 lg:py-[80px]">
       {/* Tabs */}
       <div className="flex items-center border-b border-[#c6cace] w-full max-w-[1200px]">
         {tabs.map((tab, i) => (
@@ -127,7 +128,7 @@ export default function PartnershipList() {
       </div>
 
       {/* Cards grid */}
-      <div className="flex flex-wrap gap-6 justify-between w-full">
+      <div className="grid grid-cols-3 gap-6 w-full">
         {partnerships.map((p) => (
           <PartnershipCard
             key={p.id}
@@ -140,6 +141,7 @@ export default function PartnershipList() {
 
       {/* Pagination */}
       <Pagination />
+    </div>
     </section>
   );
 }
